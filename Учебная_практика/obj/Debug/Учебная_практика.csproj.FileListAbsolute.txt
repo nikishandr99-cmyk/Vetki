@@ -1,0 +1,14 @@
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.csproj.AssemblyReference.cache
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.Properties.Resources.resources
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.csproj.GenerateResource.cache
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.csproj.CoreCompileInputs.cache
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\bin\Debug\Учебная_практика.exe.config
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\bin\Debug\Учебная_практика.exe
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\bin\Debug\Учебная_практика.pdb
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.Forms.AnalysisForm.resources
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.Forms.MainForm.resources
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\________.B97F8E6D.Up2Date
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.exe
+C:\Users\Nasa\source\repos\Учебная_практика\Учебная_практика\obj\Debug\Учебная_практика.pdb

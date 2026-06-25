@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F52FA947-96A0-4FB1-98D8-FF2639EEE960}|\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|c:\\users\\nasa\\source\\repos\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\forms\\splashform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52FA947-96A0-4FB1-98D8-FF2639EEE960}|\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\forms\\splashform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52FA947-96A0-4FB1-98D8-FF2639EEE960}|\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|c:\\users\\nasa\\source\\repos\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\forms\\analysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52FA947-96A0-4FB1-98D8-FF2639EEE960}|\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\forms\\analysisform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F52FA947-96A0-4FB1-98D8-FF2639EEE960}|\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\forms\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F52FA947-96A0-4FB1-98D8-FF2639EEE960}|\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430.csproj|solutionrelative:\u0443\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\forms\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SplashForm.cs",
+              "DocumentMoniker": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\SplashForm.cs",
+              "RelativeDocumentMoniker": "\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\SplashForm.cs",
+              "ToolTip": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\SplashForm.cs",
+              "RelativeToolTip": "\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\SplashForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T10:29:52.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnalysisForm.cs",
+              "DocumentMoniker": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AnalysisForm.cs",
+              "RelativeDocumentMoniker": "\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AnalysisForm.cs",
+              "ToolTip": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AnalysisForm.cs",
+              "RelativeToolTip": "\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AnalysisForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T15:32:37.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AboutForm.cs",
+              "DocumentMoniker": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AboutForm.cs",
+              "RelativeDocumentMoniker": "\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\Nasa\\source\\repos\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AboutForm.cs",
+              "RelativeToolTip": "\u0423\u0447\u0435\u0431\u043D\u0430\u044F_\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\Forms\\AboutForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T15:32:27.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
