@@ -5,6 +5,8 @@ using Учебная_практика.Helpers;
 using Учебная_практика.Models;
 using Учебная_практика.Services;
 
+// Разработано: Подсистема пользовательского интерфейса
+
 namespace Учебная_практика.Forms
 {
     public partial class MainForm : Form
