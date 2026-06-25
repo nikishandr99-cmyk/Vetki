@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Data.SqlClient;
 using Учебная_практика.Models;
 
+// Разработано: Подсистема управления данными
+
 namespace Учебная_практика.Services
 {
     public static class DatabaseHelper
