@@ -1,5 +1,7 @@
 ﻿using System;
 
+// Разработано: Подсистема математического моделирования
+
 namespace Учебная_практика.Models
 {
     public class Segment
